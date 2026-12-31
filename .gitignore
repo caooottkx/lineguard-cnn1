@@ -1,0 +1,30 @@
+# Local Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+build/
+dist/
+.coverage
+htmlcov/
+
+# Runs are separate from the checked-in reference data and predictions
+/runs/
+/reproduced_*/
+/models/*.npz
+*.log
+
+# Local files
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+~$*
+*.swp

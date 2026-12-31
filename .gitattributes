@@ -1,0 +1,13 @@
+* text=auto eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.npz binary
+*.zip binary
+*.pdf binary
+*.docx binary
+data/optdigits.* -text
+results/*.csv -text
+docs/*.html linguist-generated=true
+docs/*.svg linguist-generated=true
+docs/report/figures/*.svg linguist-generated=true
+results/** linguist-generated=true
